@@ -21,6 +21,9 @@
 4. Run the command for your Zorin OS version below, then enter your password when prompted
 5. Restart your computer when it completes — you will now be running Zorin OS Pro!
 
+<br>
+
+
 ### Basic install `-6` / `-7` / `-8`
 Installs the core Pro look: themes, icons, wallpapers, and the Pro keyring. Enough to unlock the Pro appearance.
 
