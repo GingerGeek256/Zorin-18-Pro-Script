@@ -82,16 +82,9 @@ echo ""
 echo "Adding Zorin's Package Keys..."
 echo ""
 
-# Remove any old/malformed premium key if present
-sudo rm -f /etc/apt/trusted.gpg.d/zorin-os-premium-18.gpg
-
-# Dearmor and install keys (handles both ASCII-armored and binary formats)
-for key in ./zorin_apt-cdrom.gpg ./zorin-os-premium.gpg ./zorin-os.gpg; do
-    dest="/etc/apt/trusted.gpg.d/$(basename $key)"
-    if [ ! -f "$dest" ]; then
-        gpg --dearmor < "$key" | sudo tee "$dest" > /dev/null
-    fi
-done
+sudo \cp --update=none ./zorin_apt-cdrom.gpg /etc/apt/trusted.gpg.d/
+sudo \cp --update=none ./zorin-os-premium.gpg /etc/apt/trusted.gpg.d/
+sudo \cp --update=none ./zorin-os.gpg /etc/apt/trusted.gpg.d/
 
 sleep 2
 
