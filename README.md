@@ -1,6 +1,6 @@
 # Zorin-OS-Pro
 
-## This script turns your Zorin OS 16 / 17 / 18 CORE into Zorin OS 16 / 17 / 18 PRO 
+## Zorin OS 16 / 17 / 18 CORE >> Zorin OS 16 / 17 / 18 PRO 
 ### If you like it and feel it's right to do so, please consider buying a copy https://zorin.com/
 
 <br>
