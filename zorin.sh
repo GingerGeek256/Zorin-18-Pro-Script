@@ -129,6 +129,36 @@ elif [ "$version" = "18" ]; then
 else
     fail
 fi
+
+if [ "$more" = "true" ]; then
+    echo ""
+    echo "Installing Pro applications from Flathub..."
+    echo ""
+    flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+    FLATPAK_PACKAGES=(
+        org.logseq.Logseq
+        com.github.xournalpp.xournalpp
+        net.scribus.Scribus
+        org.gnome.gitlab.somas.Apostrophe
+        org.gimp.GIMP
+        org.kde.krita
+        org.inkscape.Inkscape
+        org.darktable.Darktable
+        com.github.johnfactotum.Foliate
+        org.freecadweb.FreeCAD
+        org.librecad.librecad
+        org.kde.kdenlive
+        org.blender.Blender
+        org.ardour.Ardour
+        com.obsproject.Studio
+        org.virtualbox.VirtualBox
+    )
+    for package in "${FLATPAK_PACKAGES[@]}"; do
+        echo "Installing: $package"
+        flatpak install -y flathub "$package" || echo "Skipping $package — not found on Flathub"
+    done
+fi
+
 echo ""
 echo ""
 echo "All done!"
