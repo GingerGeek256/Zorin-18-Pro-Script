@@ -1,4 +1,5 @@
 Acquire
 {
-	http::User-Agent "Zorin OS Premium";
-};	 
+    http::User-Agent "Zorin OS Premium";
+    https::User-Agent "Zorin OS Premium";
+};
