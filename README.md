@@ -39,6 +39,9 @@ Installs the core Pro look: themes, icons, wallpapers, and the Pro keyring. Enou
 ./Zorin-OS-Pro/zorin.sh -8
 ```
 
+<br>
+
+
 ### More content (recommended) `-6` / `-7` / `-8` + `-M` 
 Adds everything the basic install skips:
 - Pro creative suite (Blender, Kdenlive, etc.) and productivity apps
