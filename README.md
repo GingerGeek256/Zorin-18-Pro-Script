@@ -71,8 +71,8 @@ Adds everything the basic install skips:
 ./Zorin-OS-Pro/zorin.sh -8 -M
 ```
 # Credits
-- Thanks To The [https://zorin.com/about/](The Zorin Team) For a Pretty UI
+- Thanks To [The Zorin Team](https://zorin.com/about/) For a Pretty UI
 - Thanks To Gingergeek256 (me) For Being a Tight Wad And Then Adding Support For Zorin OS 18
-- Thanks To [https://github.com/kauancvlcnt/Zorin-OS-Pro-Nanabo](NamelessNanasi/NanashiTheNameless) Adding Zorin OS 17 Support.
-- Thanks To [https://github.com/kauancvlcnt/Zorin-OS-Pro/blob/main/README.md](PEAKYCOMMAND) For The Original Code.
-- Thanks To All Other Github Contributors.
+- Thanks To [NamelessNanasi/NanashiTheNameless](https://github.com/kauancvlcnt/Zorin-OS-Pro-Nanabo) For Adding Zorin OS 17 Support
+- Thanks To [PEAKYCOMMAND](https://github.com/kauancvlcnt/Zorin-OS-Pro/blob/main/README.md) For The Original Code
+- Thanks To All Other Github Contributors
