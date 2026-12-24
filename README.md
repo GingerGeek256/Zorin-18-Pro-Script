@@ -1,4 +1,4 @@
-# Zorin-OS-Pro
+# Zorin-OS-Pro - still working on it. Only the additional software is currently added.
 
 ## Zorin OS 16 / 17 / 18 CORE >> Zorin OS 16 / 17 / 18 PRO 
 ### If you like it and feel it's right to do so, please consider buying a copy https://zorin.com/
