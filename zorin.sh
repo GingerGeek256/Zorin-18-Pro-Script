@@ -82,9 +82,10 @@ echo ""
 echo "Adding Zorin's Package Keys..."
 echo ""
 
-sudo \cp --update=none ./zorin_apt-cdrom.gpg /etc/apt/trusted.gpg.d/
-sudo \cp --update=none ./zorin-os-premium.gpg /etc/apt/trusted.gpg.d/
-sudo \cp --update=none ./zorin-os.gpg /etc/apt/trusted.gpg.d/
+sudo \cp -f ./zorin_apt-cdrom.gpg /etc/apt/trusted.gpg.d/
+sudo \cp -f ./zorin-os-premium.gpg /etc/apt/trusted.gpg.d/
+sudo \cp -f ./zorin-os.gpg /etc/apt/trusted.gpg.d/
+
 
 sleep 2
 
