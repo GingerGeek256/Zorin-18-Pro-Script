@@ -4,7 +4,11 @@
 
 ### If you like it and feel it's right to do so, please consider buying a copy https://zorin.com/
 
+<br>
+
 ### THIS IS NOT OFFICIAL. THIS IS A COMMUNITY SCRIPT. THIS IS NOT IN ANY WAY ASSOCIATED WITH THE ZORIN PROJECT.
+
+<br>
 
 <p align="center">
 <img width="700" src="https://user-images.githubusercontent.com/91558914/184500559-7c74f6db-f82d-415f-b88a-c00e09c600e3.png">
@@ -13,6 +17,8 @@
 <p align="center">
 <img width="700" src="https://user-images.githubusercontent.com/91558914/184501028-9958ac42-0cfb-4870-bf56-8ce24e6437f0.png">
 </p>
+
+<br>
 
 # Installation:
 1. Click the green **[<> Code]** button on this GitHub page and select **Download ZIP**
