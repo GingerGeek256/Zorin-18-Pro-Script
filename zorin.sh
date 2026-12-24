@@ -136,7 +136,7 @@ if [ "$more" = "true" ]; then
     echo ""
     flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
     FLATPAK_PACKAGES=(
-        org.logseq.Logseq
+        com.logseq.Logseq
         com.github.xournalpp.xournalpp
         net.scribus.Scribus
         org.gnome.gitlab.somas.Apostrophe
@@ -151,12 +151,27 @@ if [ "$more" = "true" ]; then
         org.blender.Blender
         org.ardour.Ardour
         com.obsproject.Studio
-        org.virtualbox.VirtualBox
     )
     for package in "${FLATPAK_PACKAGES[@]}"; do
+        echo ""
+        echo "Checking: $package"
+        if flatpak info "$package" &>/dev/null; then
+            echo "$package is already installed."
+            continue
+        fi
         echo "Installing: $package"
-        flatpak install -y flathub "$package" || echo "Skipping $package — not found on Flathub"
+        if flatpak install -y flathub "$package"; then
+            if flatpak info "$package" &>/dev/null; then
+                echo "$package installed successfully."
+            else
+                echo "ERROR: $package installation could not be verified."
+            fi
+        else
+            echo "ERROR: Installation failed for $package."
+        fi
     done
+    echo "Installing VirtualBox..."
+    sudo apt-get install -y virtualbox
 fi
 
 echo ""
