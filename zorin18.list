@@ -10,3 +10,5 @@ deb https://packages.zorinos.com/apps noble main
 deb https://packages.zorinos.com/drivers noble main restricted
 # deb-src https://packages.zorinos.com/drivers noble main restricted
 
+deb [signed-by=/etc/apt/trusted.gpg.d/zorin-os-premium.gpg] https://packages.zorinos.com/premium noble main
+# deb-src [signed-by=/etc/apt/trusted.gpg.d/zorin-os-premium.gpg] https://packages.zorinos.com/premium noble main
