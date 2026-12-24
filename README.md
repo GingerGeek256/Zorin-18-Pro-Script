@@ -21,6 +21,9 @@
 4. Run the command for your Zorin OS version below, then enter your password when prompted
 5. Restart your computer when it completes — you will now be running Zorin OS Pro!
 
+### `-8` / `-7` / `-6` — Basic install
+Installs the core Pro look: themes, icons, wallpapers, and the Pro keyring. Enough to unlock the Pro appearance.
+
 ### For Zorin 16
 ```bash
 ./Zorin-OS-Pro/zorin.sh -6
@@ -36,7 +39,14 @@
 ./Zorin-OS-Pro/zorin.sh -8
 ```
 
-## For More Content
+### `-M` — More content (recommended)
+Adds everything the basic install skips:
+- Pro creative suite (Blender, Kdenlive, etc.) and productivity apps
+- Media codecs and restricted add-ons
+- Zorin Connect (phone integration)
+- Windows app support shortcut
+- Sound theme, system defaults, GNOME overlay, and more
+
 ##### Zorin 16
 ```bash
 ./Zorin-OS-Pro/zorin.sh -6 -M
