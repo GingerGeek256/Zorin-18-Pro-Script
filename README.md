@@ -1,4 +1,5 @@
-# The Zorin Pro-Inator v1.0.0
+# The Zorin Pro-Inator
+
 
 Tested 100% Working On Zorin OS 18
 
