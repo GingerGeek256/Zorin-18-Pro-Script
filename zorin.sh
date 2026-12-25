@@ -24,7 +24,7 @@ echo "|                                                                         
 echo "+---------------------------------------------------------------------------------+"
 echo ""
 echo ""
-echo "ZORIN PROINATOR Script v1.0.0 For Zorin Pro 18 With Full Theme And Software Package Download By Gingergeek256" 
+echo "ZORIN PROINATOR Script v1.0.1 For Zorin Pro 18 With Full Theme And Software Package Download By Gingergeek256" 
 echo "Forked From NamelessNanashi/NanashiTheNameless - Original Code By PEAKYCOMMAND"
 echo ""
 echo "(Please note this version ONLY tested on Zorin 18)"
