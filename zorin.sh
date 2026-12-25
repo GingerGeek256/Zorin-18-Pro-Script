@@ -28,13 +28,7 @@ echo "ZORIN PROINATOR Script v1.0.1 For Zorin Pro 18 With Full Theme And Softwar
 echo "Forked From NamelessNanashi/NanashiTheNameless - Original Code By PEAKYCOMMAND"
 echo ""
 echo "(Please note this version ONLY tested on Zorin 18)"
-echo ""
-echo "(For Zorin 16 add the -6 flag)"
-echo "(For Zorin 17 add the -7 flag)"
-echo "(For Zorin 18 add the -8 flag)"
-echo "(For Full Content add the -M flag)"
-echo "(Example: ./zorin.sh -8 -M)"
-echo "(Then grab a coffee, it can take a few minutes)"
+echo "(Enter password and wait to ok [Y] installation when prompted. Software will take a few minutes)"
 echo ""
 
 echo ""
@@ -42,7 +36,7 @@ sleep 8
 
 function fail() {
         echo ""
-        echo "You are not running this script correctly, read the GitHub https://github.com/gingergeek256/Zorin-OS-Pro/ for more info"
+        echo "You are not running this script correctly! Example use: ./zorin.sh -8 -M"
         echo ""
         exit 1
 }
