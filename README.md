@@ -1,4 +1,6 @@
-![Zorin OS Pro](https://github.com/GingerGeek256/Zorin-OS-Pro-18-free/raw/main/screenshot.png)
+
+<td align="center"><a href="https://github.com/GingerGeek256/Zorin-OS-Pro-18-free/raw/main/screenshot.png"><img src="https://github.com/GingerGeek256/Zorin-OS-Pro-18-free/raw/main/screenshot.png" width="280" height="160"></a></td>
+<td align="center">
 
 # The Zorin Pro-Inator
 
