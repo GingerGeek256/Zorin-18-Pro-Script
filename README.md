@@ -64,7 +64,7 @@ Software:
 1. Click the green **[<> Code]** button on this GitHub page and select **Download ZIP**
 2. Extract the ZIP file and open the extracted folder
 3. Right-click inside the folder and select **Open Terminal Here**
-4. Run the command for your Zorin OS version below `./zorin.sh -8 -M`, then enter your password when prompted and wait for the script to complete.
+4. Run the command for your Zorin OS version below e.g `./zorin.sh -8 -M`, then enter your password when prompted and wait for the script to complete.
 5. Restart your computer when it completes to apply your new Zorin OS Pro appearance and installed packages.
 
 <br>
