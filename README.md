@@ -3,7 +3,7 @@
 
 Tested 100% Working On Zorin OS 18
 
-If you like it and feel it's right to do so, please consider buying a copy https://zorin.com/
+If you like Zorin and feel it's right to do so, please consider buying a copy https://zorin.com/
 
 **THIS IS NOT OFFICIAL. THIS IS A COMMUNITY SCRIPT. THIS IS NOT IN ANY WAY ASSOCIATED WITH THE ZORIN PROJECT.**
 
