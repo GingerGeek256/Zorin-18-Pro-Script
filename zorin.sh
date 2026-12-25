@@ -31,7 +31,6 @@ echo ""
 echo "ZORIN PROINATOR Script v1.0.1 For Zorin Pro 18 With Full Theme And Software Package Download By Gingergeek256" 
 echo "Forked From NamelessNanashi/NanashiTheNameless - Original Code By PEAKYCOMMAND"
 echo ""
-echo "(Please note this version ONLY tested on Zorin 18)"
 echo "(Enter password and wait to ok [Y] installation when prompted. Software will take a few minutes)"
 echo ""
 
@@ -48,38 +47,21 @@ function fail() {
 # Parse command line arguments for flag
 while getopts "678M" opt; do
   case $opt in
-    6) version="16" ;;
-    7) version="17" ;;
-    8) version="18" ;;
-    M) more="true"  ;;
-  esac
+    6)
+        version="16"
+    ;;
+    7)
+        version="17"
+    ;;
+    8)
+        version="18"
+    ;;
+    M)
+        more="true"
+    ;;
+    esac
 done
-
-# If no flags given, prompt interactively
-if [ -z ${version+x} ]; then
-    echo "Select Zorin OS version:"
-    echo "  6) Zorin OS 16"
-    echo "  7) Zorin OS 17"
-    echo "  8) Zorin OS 18"
-    read -rp "Enter version (6/7/8): " ver_input
-    case "$ver_input" in
-        6) version="16" ;;
-        7) version="17" ;;
-        8) version="18" ;;
-        *) fail ;;
-    esac
-
-    echo ""
-    echo "Select install mode:"
-    echo "  T) Theme install only"
-    echo "  M) Full install (themes + software)"
-    read -rp "Enter mode (T/M): " mode_input
-    case "${mode_input^^}" in
-        M) more="true"  ;;
-        T) more="false" ;;
-        *) fail ;;
-    esac
-fi
+if [ -z ${version+x} ] ; then fail; fi
 
 echo ""
 echo "Preparing to install dependencies..."
