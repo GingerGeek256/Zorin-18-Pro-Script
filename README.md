@@ -117,8 +117,8 @@ I could just about forgive that ***but*** Zorin ***also*** installed a ***second
 
 So I restored my windows and macOS bootloader(s) and reset my BIOS, checked both booted fine and then booted back into Zorin via my chain-loader pointing at Zorin's EFI grubx64.<br> Another reboot later and the boot priority was changed ***again***!. My chain-loader had no BIOS entry ***yet again***!<br>
 
-I was annoyed.<br>
-This repository is the result.<br>
+I was annoyed so I went on a rampage mission hungry for sweet revenge!<br>
+This repository is the result Zorin OS 18 Pro free and a rant.<br>
 Make of that what you will.
 <br><br>
 The trick - for anyone installing a multi boot system - is to DISABLE the Zorin boot option in the BIOS completely and let your 
