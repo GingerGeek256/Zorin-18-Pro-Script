@@ -1,6 +1,6 @@
 # The Zorin Pro-Inator
 
-The Zorin Pro-Inator is a community installer designed to transform Zorin Core into a Zorin Pro `like` OS. It automates the installation and configuration of Zorin's premium software packages, desktop themes, layouts, icons, wallpapers and bundled applications for convenience as these packages can be obtained for free by downloading and installing manually.
+The Zorin Pro-Inator is a community installer designed to transform Zorin Core into a Zorin Pro `like` OS. It automates the installation and configuration of Zorin's premium software packages, desktop themes, layouts, icons, wallpapers and bundled applications for your convenience. These packages can be obtained for free by downloading and installing manually or by paying the Zorin OS Pro fee. The Zorin Pro-Inator may just be the better choice.
 
 It provides two installation options:
 
@@ -8,7 +8,6 @@ It provides two installation options:
 - **Full Install:** Installs the appearance components, premium packages and bundled applications.
 
 The result is a Zorin OS installation equipped with the additional software and customisation components associated with Zorin OS Pro.
-
 
 Tested 100% Working On Zorin OS 18
 
