@@ -1,20 +1,42 @@
 #!/usr/bin/env bash
 
-echo "███████╗ ██████╗ ██████╗ ██╗███╗   ██╗     ██████╗ ███████╗    ██████╗ ██████╗  ██████╗ "
-echo "╚══███╔╝██╔═══██╗██╔══██╗██║████╗  ██║    ██╔═══██╗██╔════╝    ██╔══██╗██╔══██╗██╔═══██╗"
-echo "  ███╔╝ ██║   ██║██████╔╝██║██╔██╗ ██║    ██║   ██║███████╗    ██████╔╝██████╔╝██║   ██║"
-echo " ███╔╝  ██║   ██║██╔══██╗██║██║╚██╗██║    ██║   ██║╚════██║    ██╔═══╝ ██╔══██╗██║   ██║"
-echo "███████╗╚██████╔╝██║  ██║██║██║ ╚████║    ╚██████╔╝███████║    ██║     ██║  ██║╚██████╔╝"
-echo "╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝     ╚═════╝ ╚══════╝    ╚═╝     ╚═╝  ╚═╝ ╚═════╝ "
-echo "|ZORIN-OS-PRO| |Script v6.0.0| |18 Added by Gingergeek256| |Overhauled By NamelessNanasi/gingergeek256| |original by PEAKYCOMMAND|"
+echo "+---------------------------------------------------------------------------------+"
+echo "|                      ███████╗ ██████╗ ██████╗ ██╗███╗   ██╗                     |"
+echo "|                      ╚══███╔╝██╔═══██╗██╔══██╗██║████╗  ██║                     |"
+echo "|                        ███╔╝ ██║   ██║██████╔╝██║██╔██╗ ██║                     |"
+echo "|                       ███╔╝  ██║   ██║██╔══██╗██║██║╚██╗██║                     |"
+echo "|                      ███████╗╚██████╔╝██║  ██║██║██║ ╚████║                     |"
+echo "|                      ╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝                     |"
+echo "|                                                                                 |"
+echo "|  ██████╗ ██████╗  ██████╗       ██╗███╗   ██╗ █████╗ ████████╗ ██████╗ ██████╗  |"
+echo "|  ██╔══██╗██╔══██╗██╔═══██╗      ██║████╗  ██║██╔══██╗╚══██╔══╝██╔═══██╗██╔══██╗ |"
+echo "|  ██████╔╝██████╔╝██║   ██║█████╗██║██╔██╗ ██║███████║   ██║   ██║   ██║██████╔╝ |"
+echo "|  ██╔═══╝ ██╔══██╗██║   ██║╚════╝██║██║╚██╗██║██╔══██║   ██║   ██║   ██║██╔══██╗ |"
+echo "|  ██║     ██║  ██║╚██████╔╝      ██║██║ ╚████║██║  ██║   ██║   ╚██████╔╝██║  ██║ |"
+echo "|  ╚═╝     ╚═╝  ╚═╝ ╚═════╝       ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝   ╚═╝    ╚═════╝ ╚═╝  ╚═╝ |"
+echo "|                                                                                 |"
+echo "|                                                                                 |"
+echo "|                           -*-*- Zorin OS Pro -*-*-                              |"
+echo "|                  -*-*-*- The GingerGeek256 Edition -*-*-*-                      |" 
+echo "|                      -*-*- -*-*--*-*- -*-*--*-*- -*-*-                          |"
+echo "|                                                                                 |"
+echo "|                                                                                 |"
+echo "+---------------------------------------------------------------------------------+"
 echo ""
-echo "(Please note this version ONLY works on Zorin 17 and 16 and 18)"
 echo ""
-echo "(to use this script on Zorin 16 add the -6 flag or -7 for zorin 17 or -8 for zorin 18)"
-echo "(add -M for more content)"
+echo "ZORIN PROINATOR Script v1.0.0 For Zorin Pro 18 With Full Theme And Software Package Download By Gingergeek256" 
+echo "Forked From NamelessNanashi/NanashiTheNameless - Original Code By PEAKYCOMMAND"
 echo ""
-echo "THIS CODE AND ACCOMPANYING DOCUMENTATION WERE OVERHAULED SIGNIFICANTLY BY NamelessNanashi AND UPDATED TO 18 BY gingergeek256, "
-echo "IF YOU GOT THIS CODE ELSEWHERE KNOW THAT THE CODE SHOULD NOT BE FULLY TRUSTED DUE TO THE IMPROPER ETIQUETTE AND ACTIONS OF THE ORIGINAL DEV!"
+echo "(Please note this version ONLY tested on Zorin 18)"
+echo ""
+echo "(For Zorin 16 add the -6 flag)"
+echo "(For Zorin 17 add the -7 flag)"
+echo "(For Zorin 18 add the -8 flag)"
+echo "(For Full Content add the -M flag)"
+echo "(Example: ./zorin.sh -8 -M)"
+echo "(Then grab a coffee, it can take a few minutes)"
+echo ""
+
 echo ""
 sleep 8
 
@@ -103,7 +125,7 @@ echo "Adding premium content..."
 echo ""
 
 # update packages
-sudo aptitude update ; sudo apt-get update
+sudo apt-get update
 
 if [ "$version" = "16" ]; then
     # install 16 pro content
@@ -176,8 +198,5 @@ fi
 
 echo ""
 echo ""
-echo "All done!"
-echo ""
-echo 'Please Reboot your Zorin Instance... you can do so with "sudo reboot"'
-echo ""
+echo 'To Finish The Process Please Reboot Your PC.... Enjoy'
 echo ""
