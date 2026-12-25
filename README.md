@@ -6,8 +6,6 @@ If you like it and feel it's right to do so, please consider buying a copy https
 
 **THIS IS NOT OFFICIAL. THIS IS A COMMUNITY SCRIPT. THIS IS NOT IN ANY WAY ASSOCIATED WITH THE ZORIN PROJECT.**
 
-> "The Zorin Pro-Inator" is a comprehensive installer for Zorin OS 16, 17 and 18. It automates the installation of Zorin's premium packages, themes, icons, wallpapers and layouts and applications bundled with Zorin OS 18 Pro. Based on the work of the original zorin-pro-script community contributors, The Zorin Pro-Inator now upgrades the core version to the full pro version. This implementation has been tested and verified fully working with Zorin OS 18 🤓.
-
 ### What You Get:
 
 Themes:
@@ -21,10 +19,10 @@ Themes:
 7. elementary OS-like
 8. Cinnamon-like
 
-Wallpaper:
-zorin-os-pro-wallpapers
-zorin-os-pro-wallpapers-16
-zorin-os-pro-wallpapers-18
+Wallpaper: 
+1. zorin os pro wallpapers
+2. zorin os pro 16 wallpapers
+3. zorin os pro 18 wallpapers
 
 Software:
 
@@ -44,6 +42,9 @@ Software:
 - Ardour
 - OBS Studio System tools
 - VirtualBox
+
+This themes list is not exact. It is now 2:30am on christmas eve with jamaican rum...<br> So Happy Christmas if it's your thing.<br>
+If not, then happy whatever :)<br><br>
 
 <br>
 
@@ -91,6 +92,24 @@ Software:
 # zorin 18
 ./zorin.sh -8 -M
 ```
+
+## Why This Repository Exists
+
+I was planning to buy Zorin OS Pro.
+
+So, I installed Zorin OS.
+
+During installation, my existing BOOTx64.EFI disappeared from the EFI partition on an entirely separate NVMe drive. Not Zorin's drive. Not Zorin's EFI partition. Another drive entirely.
+
+Zorin also installed a second bootloader on its ***own*** EFI partition! And changed my UEFI boot priority! And completely REMOVED the BIOS entry for my existing chain loader! After resetting my BIOS settings, restoring my windows and macOS bootloader(s) the boot priority was changed ***again***!.
+
+I've installed Linux distributions, and I've never experienced anything quite like this!
+
+I understand that Zorin - given the target audience - may have to contend with Windows Boot Manager, which does have an opinionated approach to boot management. But replacing that behaviour with something that is WORSE is NOT an IMPROVEMENT!.
+
+Well I can now say I have tested Zorin. This repository is the result!
+
+Make of that what you will.
 
 # Credits
 
