@@ -34,6 +34,8 @@ Wallpaper:
 2. zorin os pro 16 wallpapers
 3. zorin os pro 18 wallpapers
 
+This themes list is not exact. It is now 2:30am on christmas eve with jamaican rum...<br> So Happy Christmas if it's your thing.<br>
+If not, then happy whatever :)<br><br>
 Software:
 
 - Logseq
@@ -53,8 +55,7 @@ Software:
 - OBS Studio System tools
 - VirtualBox
 
-This themes list is not exact. It is now 2:30am on christmas eve with jamaican rum...<br> So Happy Christmas if it's your thing.<br>
-If not, then happy whatever :)<br><br>
+
 
 <br>
 
