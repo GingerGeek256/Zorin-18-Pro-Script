@@ -48,21 +48,38 @@ function fail() {
 # Parse command line arguments for flag
 while getopts "678M" opt; do
   case $opt in
-    6)
-        version="16"
-    ;;
-    7)
-        version="17"
-    ;;
-    8)
-        version="18"
-    ;;
-    M)
-        more="true"
-    ;;
-    esac
+    6) version="16" ;;
+    7) version="17" ;;
+    8) version="18" ;;
+    M) more="true"  ;;
+  esac
 done
-if [ -z ${version+x} ] ; then fail; fi
+
+# If no flags given, prompt interactively
+if [ -z ${version+x} ]; then
+    echo "Select Zorin OS version:"
+    echo "  6) Zorin OS 16"
+    echo "  7) Zorin OS 17"
+    echo "  8) Zorin OS 18"
+    read -rp "Enter version (6/7/8): " ver_input
+    case "$ver_input" in
+        6) version="16" ;;
+        7) version="17" ;;
+        8) version="18" ;;
+        *) fail ;;
+    esac
+
+    echo ""
+    echo "Select install mode:"
+    echo "  T) Theme install only"
+    echo "  M) Full install (themes + software)"
+    read -rp "Enter mode (T/M): " mode_input
+    case "${mode_input^^}" in
+        M) more="true"  ;;
+        T) more="false" ;;
+        *) fail ;;
+    esac
+fi
 
 echo ""
 echo "Preparing to install dependencies..."
