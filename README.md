@@ -11,7 +11,7 @@ It provides two installation options:
 - **Theme Install:** Installs the available Zorin Pro appearance components.
 - **Full Install:** Installs the appearance components, premium packages and bundled applications.
 
-The result is a Zorin OS installation equipped with the additional software and customisation components associated with Zorin OS Pro.
+The result is a Zorin OS installation equipped with the additional software and customization components associated with premium tier Zorin OS Pro 18.
 
 Tested 100% Working On Zorin OS 18
 
