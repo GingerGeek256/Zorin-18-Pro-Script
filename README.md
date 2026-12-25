@@ -103,24 +103,25 @@ Software:
 # zorin 18
 ./zorin.sh -8 -M
 ```
+<br>
 
 ## Why This Repository Exists
 
-I was planning to buy Zorin OS Pro.
-
-So, I installed Zorin OS.
-
-During installation, my existing BOOTx64.EFI disappeared from the EFI partition on an entirely separate NVMe drive. Not Zorin's drive. Not Zorin's EFI partition. Another drive entirely.
-
-Zorin also installed a second bootloader on its ***own*** EFI partition! And changed my UEFI boot priority! And completely REMOVED the BIOS entry for my existing chain loader! After resetting my BIOS settings, restoring my windows and macOS bootloader(s) the boot priority was changed ***again***!.
-
-I've installed Linux distributions, and I've never experienced anything quite like this!
-
-I understand that Zorin - given the target audience - may have to contend with Windows Boot Manager, which does have an opinionated approach to boot management. But replacing that behaviour with something that is WORSE is NOT an IMPROVEMENT!.
-
-Well I can now say I have tested Zorin. This repository is the result!
-
+I was planning to buy Zorin OS Pro.<br>
+So, I installed Zorin OS.<br>
+During installation, my existing windows and macOs BOOTx64.EFI were overwritten by Zorin's bootloader.<br> This was an EFI partition on an entirely separate NVMe drive. Not Zorin's EFI partition. Not Zorin's drive. But another drive entirely.<br>
+Widows does exactly the same thing and I could just about forgive that but
+Zorin ***also*** installed a ***second*** bootloader on its ***own*** EFI partition ***and*** removed my UEFI boot entries!<br>
+Hijacking my existing chain loader BOOTx64!<br>I know there is an option to install "along side" another os, but that targets shared partition tables on a single drive.<br>
+After restoring my windows and macOS bootloader(s) and resetting my BIOS settings I booted back to Zorin via my chain-loader pointing at Zorin's own EFI.<br> Another reboot later and the boot priority was changed ***again***!.<br>
+I've installed a Linux distribution or two and I've never experienced anything quite like this!<br>
+The trick - for anyone installing a multi boot system - is to DISABLE the Zorin boot option in the BIOS completely and let your 
+chain-loader handle the rest.<br>
+So now I can say I have experienced Zorin and it was not good.<br>
+This repository is the result!<br>
 Make of that what you will.
+
+<br>
 
 # Credits
 
